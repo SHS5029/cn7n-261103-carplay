@@ -1,0 +1,16 @@
+#!/bin/sh
+# 진짜 HMG-API 1.1.0 엔진(호스트 JVM)으로 넘긴다. 앱 클래스 확인(MapCheck)과 map-car만 흉내
+[ -f "$MOCK/down" ] && exit 1
+case "$1" in ping) echo pong; exit 0 ;; engine) shift ;; *) exit 2 ;; esac
+echo "$PWD $*" >> "$MOCK/engine-calls.txt"
+# 전원 꺼짐: 지도 확인을 시작할 때 부른 셸을 죽인다
+[ -f "$MOCK/poweroff" ] && [ "$1" = verify-map ] && { rm "$MOCK/poweroff"; kill -9 $PPID; exit 1; }
+if [ "$1" = map-car ]; then
+  [ -f "$MOCK/mapcar-fail" ] && { echo "map-car failed"; exit 1; }
+  exec python3 -I "$TESTS/mock.py" mapcar "$MOCK" "$V1" "$REPORT" "$2"
+fi
+chk=pass
+# 우리 지도가 들어 있을 때만 확인이 실패하게(MOCK/failmap에 실패할 지점)
+[ -f "$MOCK/failmap" ] && [ -d "$MOCK/data/hmgapi/maps/hyundai/cn7n" ] && chk="fail:$(cat "$MOCK/failmap")"
+export HMGAPI_PRODUCT=$(getprop ro.build.product) HMGAPI_ONEBIN=cn7n_kr
+HMGAPI_ROOT=$MOCK HMGAPI_HOST=1 HMGAPI_TEST_MAPCHECK=$chk exec java -cp "$CLASSES" hmgapi.engine.Engine "$@"

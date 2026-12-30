@@ -1,0 +1,3 @@
+#!/bin/sh
+# nemesis ui error <문구>: NEMESIS 실패 창이 읽는 파일에 쓴다(NEMESIS 1.18.0 pkg.c cmd_ui)
+[ "$1 $2" = "ui error" ] && printf '%s\n' "$3" > "$MOCK/ui.error"

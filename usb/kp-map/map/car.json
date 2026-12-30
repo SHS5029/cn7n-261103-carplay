@@ -1,0 +1,168 @@
+{
+  "make": "hyundai",
+  "model": "cn7n",
+  "name": "Avante N",
+  "region": "kor",
+  "firmware": "261103",
+  "products": [
+    "CN7N.KOR."
+  ],
+  "status": "mapped",
+  "verified": null,
+  "files": {
+    "/system/app/ButtonSettings.odex": "a25dda88c20ad7eeebfdbd7f4f1cfc14",
+    "/system/app/HKMC_BtSettings.odex": "e75198399d1605baba6d82e565487631",
+    "/system/app/HKMC_DiPO.odex": "f8265ab09aa075bd5c998d76f65104cf",
+    "/system/app/HKMC_GPM.odex": "8a7c2ec8ad85d761ed199dc3500d5239",
+    "/system/app/HKMC_HomeSetting_WP.odex": "fd3a4ac518a1290c4808733278272c85",
+    "/system/app/Iap2ServerApp.odex": "2682d8cc9b34e6f1370325ed6a0cc1c3",
+    "/system/app/Launcher_WP3.odex": "f2e08771d6835596b17294c6a7ac8bd1",
+    "/system/app/RightScreenHome.odex": "696146e766b88da0f3be32941dd129b0",
+    "/system/app/Settings_W.odex": "091aecc03c4d98a8b0735cae48a92d67",
+    "/system/app/ThemeSettings.odex": "36c8ce5f813032ddd8aa251842a683a2",
+    "/system/framework/automotive-service.odex": "a518c74d5c844c320a71bcad1d206d56",
+    "/system/framework/automotive.odex": "7ff1c67f3ceb1079b420041463615166",
+    "/system/framework/com.broadcom.bt.jar": "dbf374aa8bde80fad95746a67719ce51",
+    "/system/framework/com.hkmc.ext.hcan.odex": "6192a814319c909a3540a8cda1f82530",
+    "/system/framework/com.tcc.iap2.odex": "51fe1b27f812fef2cd6026042ff2680d",
+    "/system/framework/core.odex": "a18b3020cd335247759cc45d14eb5cd8",
+    "/system/framework/framework.odex": "5d7974438524e0d9589c7effe0913d47",
+    "/system/framework/framework2.odex": "27399262ff6913f774bbdaed24b89fe2"
+  },
+  "apps": [
+    "btsettings",
+    "buttonsettings",
+    "dipo",
+    "framework",
+    "gpm",
+    "homesetting",
+    "iap2",
+    "launcher",
+    "panel",
+    "settings",
+    "themesettings"
+  ],
+  "app_files": {
+    "btsettings": {
+      "package": "com.android.btsettings",
+      "files": [
+        "/system/app/HKMC_BtSettings.odex"
+      ]
+    },
+    "buttonsettings": {
+      "package": "com.android.buttonsettings",
+      "files": [
+        "/system/app/ButtonSettings.odex"
+      ]
+    },
+    "dipo": {
+      "package": "com.daudio.app.dipo",
+      "files": [
+        "/system/app/HKMC_DiPO.odex",
+        "/system/framework/com.tcc.iap2.odex",
+        "/system/framework/com.broadcom.bt.jar"
+      ]
+    },
+    "framework": {
+      "package": null,
+      "files": [
+        "/system/framework/framework.odex",
+        "/system/framework/core.odex",
+        "/system/framework/framework2.odex",
+        "/system/framework/automotive.odex",
+        "/system/framework/com.hkmc.ext.hcan.odex",
+        "/system/framework/automotive-service.odex"
+      ]
+    },
+    "gpm": {
+      "package": "com.google.android.projection.sink",
+      "files": [
+        "/system/app/HKMC_GPM.odex"
+      ]
+    },
+    "homesetting": {
+      "package": "com.hkmc.system.app.homesetting",
+      "files": [
+        "/system/app/HKMC_HomeSetting_WP.odex"
+      ]
+    },
+    "iap2": {
+      "package": "com.tcc.iap2server",
+      "files": [
+        "/system/app/Iap2ServerApp.odex"
+      ]
+    },
+    "launcher": {
+      "package": "com.android.launcher3",
+      "files": [
+        "/system/app/Launcher_WP3.odex"
+      ]
+    },
+    "panel": {
+      "package": "com.mobis.splitscreen.right",
+      "files": [
+        "/system/app/RightScreenHome.odex"
+      ]
+    },
+    "settings": {
+      "package": "com.android.settings",
+      "files": [
+        "/system/app/Settings_W.odex"
+      ]
+    },
+    "themesettings": {
+      "package": "com.android.themesettings",
+      "files": [
+        "/system/app/ThemeSettings.odex"
+      ]
+    }
+  },
+  "by_reference": [
+    "btsettings.projection_helper",
+    "btsettings.projection_helper.device_connections_available",
+    "btsettings.projection_helper.open_device_connections",
+    "btsettings.projection_helper.open_other_page",
+    "btsettings.projection_helper.open_wireless_page",
+    "dipo.iap2.bt_address",
+    "dipo.iap2.set_notify_on",
+    "iap2.service.get_component",
+    "iap2.service.receive_connect",
+    "iap2.service.receive_disconnect",
+    "panel.home.build_views",
+    "panel.test_gate",
+    "panel.test_gate.on",
+    "panel.test_page",
+    "themesettings.split_item.type"
+  ],
+  "missing": {
+    "buttonsettings.adapter": "0 classes match",
+    "buttonsettings.adapter.set_boolean_list": "needs buttonsettings.adapter",
+    "buttonsettings.adapter.set_list_items": "needs buttonsettings.adapter",
+    "buttonsettings.head_screen.adapter": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.checked_list": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.cur_list": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.init_custom_key": "0 methods match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.keycode": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.list_item": "0 methods match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.menu_list": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.set_selected": "0 methods match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.head_screen.title_list": "0 fields match in com.android.buttonsettings.CustomButtonSetting",
+    "buttonsettings.item": "0 classes match",
+    "buttonsettings.item.get_shortcut": "needs buttonsettings.item",
+    "buttonsettings.item.new": "needs buttonsettings.item",
+    "buttonsettings.row": "0 classes match",
+    "buttonsettings.row.is_check": "needs buttonsettings.row",
+    "buttonsettings.row.set_check": "needs buttonsettings.row",
+    "buttonsettings.wheel_screen.adapter": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.checked_list": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.cur_list": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.init_custom_key": "0 methods match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.keycode": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.list_item": "0 methods match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.menu_list": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.set_selected": "0 methods match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "buttonsettings.wheel_screen.title_list": "0 fields match in com.android.buttonsettings.CustomButtonSettingSWRC",
+    "panel.home.test_page": "0 fields match in com.mobis.splitscreen.right.SplitScreenHome",
+    "settings.split_screen.supported": "0 methods match in com.android.settings.util.SplitScreenUtils"
+  }
+}

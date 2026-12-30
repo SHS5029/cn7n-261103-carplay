@@ -1,0 +1,10 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+/.ignore
+# 받아 온 원본과 만들어 낸 것
+/src/
+/upstream/
+/research/
+/dist/
+/tests/host/
+.DS_Store

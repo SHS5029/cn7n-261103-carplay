@@ -1,0 +1,10 @@
+#!/bin/sh
+# busybox 흉내: 맥의 도구로 넘긴다. md5sum은 가짜 순정 파일("MOCKMD5 <md5>")이면 적힌 값을 낸다
+a=$1; shift
+if [ "$a" = md5sum ]; then
+  t=$(mktemp); cat > "$t"
+  read -r k v < "$t"
+  if [ "$k" = MOCKMD5 ]; then echo "$v  -"; else echo "$(md5 -q "$t")  -"; fi
+  rm -f "$t"; exit 0
+fi
+exec "$a" "$@"
